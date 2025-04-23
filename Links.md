@@ -16,3 +16,6 @@ Related Projects (From <https://github.com/KiaraGrouwstra/pquery?tab=readme-ov-f
 * 	[@IvanBond](https://github.com/IvanBond?tab=repositories)
 * 	[@maxim-uvarov](https://github.com/maxim-uvarov?tab=repositories)
 
+CE
+*       https://github.com/microsoft/pbiworkshops
+
